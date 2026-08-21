@@ -1,0 +1,1294 @@
+﻿<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Baby London | ئەشیای مناڵان</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Vazirmatn",sans-serif;
+}
+
+:root{
+    --pink:#ff6f9f;
+    --pink-light:#ffd8e6;
+    --purple:#9b8cff;
+    --blue:#76cfff;
+    --text:#282536;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    padding:25px 12px 40px;
+    overflow-x:hidden;
+
+    color:var(--text);
+
+    background:
+        radial-gradient(circle at 5% 15%, #ffd4e5 0, transparent 24%),
+        radial-gradient(circle at 95% 20%, #d8d4ff 0, transparent 25%),
+        radial-gradient(circle at 5% 80%, #c9ecff 0, transparent 28%),
+        radial-gradient(circle at 95% 85%, #ffd4e9 0, transparent 28%),
+        linear-gradient(135deg,#fff7fa,#eef9ff);
+
+    background-attachment:fixed;
+}
+
+
+/* =========================
+   BACKGROUND DECORATIONS
+========================= */
+
+.bg-heart,
+.bg-star,
+.bg-cloud{
+    position:fixed;
+    pointer-events:none;
+    z-index:-1;
+}
+
+.bg-heart{
+    color:#ff9fc0;
+    font-size:42px;
+    opacity:.45;
+    animation:float 5s ease-in-out infinite;
+}
+
+.h1{
+    top:5%;
+    right:4%;
+}
+
+.h2{
+    top:48%;
+    left:3%;
+    font-size:35px;
+}
+
+.h3{
+    bottom:8%;
+    right:6%;
+    font-size:30px;
+}
+
+.bg-star{
+    color:#a990ff;
+    font-size:24px;
+    opacity:.45;
+    animation:twinkle 3s infinite;
+}
+
+.s1{
+    top:15%;
+    left:6%;
+}
+
+.s2{
+    top:35%;
+    right:5%;
+}
+
+.s3{
+    bottom:20%;
+    left:8%;
+}
+
+.s4{
+    bottom:8%;
+    right:15%;
+}
+
+.bg-cloud{
+    width:180px;
+    height:70px;
+    border-radius:100px;
+    background:rgba(255,255,255,.55);
+    filter:blur(4px);
+}
+
+.c1{
+    top:25%;
+    left:-80px;
+}
+
+.c2{
+    bottom:12%;
+    right:-80px;
+}
+
+
+@keyframes float{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+
+@keyframes twinkle{
+
+    0%,100%{
+        opacity:.25;
+        transform:scale(.9);
+    }
+
+    50%{
+        opacity:.8;
+        transform:scale(1.15);
+    }
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container{
+    width:100%;
+    max-width:470px;
+    margin:auto;
+}
+
+.card{
+    position:relative;
+    overflow:visible;
+
+    width:100%;
+
+    padding:22px 16px 25px;
+
+    background:transparent;
+
+    border:none;
+    border-radius:0;
+
+    box-shadow:none;
+}
+
+
+/* =========================
+   PROFILE PHOTO
+========================= */
+
+.profile-wrap{
+    width:150px;
+    height:150px;
+
+    margin:0 auto 15px;
+    padding:6px;
+
+    border-radius:50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff9fc0,
+            #ffffff,
+            #83d6ff,
+            #b79cff
+        );
+
+    box-shadow:
+        0 10px 30px rgba(255,105,155,.25),
+        0 0 0 5px rgba(255,255,255,.7);
+
+    animation:photoFloat 4s ease-in-out infinite;
+}
+
+.profile-wrap img{
+    width:100%;
+    height:100%;
+
+    display:block;
+
+    object-fit:cover;
+    object-position:center;
+
+    border-radius:50%;
+    border:4px solid white;
+}
+
+
+@keyframes photoFloat{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-6px);
+    }
+}
+
+
+/* =========================
+   BRAND
+========================= */
+
+.brand{
+    text-align:center;
+}
+
+.brand h1{
+    font-size:38px;
+    line-height:1.2;
+    font-weight:800;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff5d91,
+            #9c7aff,
+            #64bfe8
+        );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+        0 5px 20px rgba(255,105,160,.12);
+}
+
+.brand h1 span{
+    color:#ff7da8;
+}
+
+.brand p{
+    margin-top:8px;
+
+    font-size:13px;
+    font-weight:600;
+
+    color:#4f4858;
+}
+
+.brand p::before,
+.brand p::after{
+    content:"♥";
+    color:#ff79a5;
+    margin:0 10px;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+
+    gap:8px;
+
+    margin:20px 0;
+}
+
+.feature{
+    min-height:91px;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    gap:8px;
+
+    background:rgba(255,255,255,.82);
+
+    border:1px solid rgba(255,255,255,.95);
+
+    border-radius:20px;
+
+    box-shadow:
+        0 8px 22px rgba(120,80,130,.08);
+
+    backdrop-filter:blur(10px);
+
+    transition:.3s;
+}
+
+.feature:hover{
+    transform:translateY(-4px);
+}
+
+.feature i{
+    font-size:25px;
+}
+
+.feature:nth-child(1) i{
+    color:#ff72a4;
+}
+
+.feature:nth-child(2) i{
+    color:#a187ff;
+}
+
+.feature:nth-child(3) i{
+    color:#ff5f91;
+}
+
+.feature:nth-child(4) i{
+    color:#55b9ec;
+}
+
+.feature span{
+    font-size:11px;
+    font-weight:700;
+}
+
+
+/* =========================
+   INFO
+========================= */
+
+.info{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    padding:16px 10px;
+
+    margin-bottom:16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,214,227,.88),
+            rgba(255,244,238,.88)
+        );
+
+    border:1px solid #ffcfdf;
+
+    border-radius:20px;
+
+    box-shadow:
+        0 8px 20px rgba(255,120,160,.08);
+
+    backdrop-filter:blur(10px);
+}
+
+.info-item{
+    text-align:center;
+    padding:0 8px;
+}
+
+.info-item + .info-item{
+    border-right:1px solid #ffb9ce;
+}
+
+.info-icon{
+    color:#ff7da6;
+    font-size:25px;
+    margin-bottom:5px;
+}
+
+.info-title{
+    color:#e95783;
+    font-weight:800;
+    font-size:13px;
+}
+
+.info-text{
+    margin-top:4px;
+
+    color:#444;
+
+    font-size:10px;
+    line-height:1.8;
+}
+
+
+/* =========================
+   LINKS
+========================= */
+
+.links{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.link{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    min-height:67px;
+
+    padding:8px 13px;
+
+    text-decoration:none;
+    color:#272431;
+
+    background:rgba(255,255,255,.91);
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,.95);
+
+    box-shadow:
+        0 7px 20px rgba(110,75,120,.08);
+
+    backdrop-filter:blur(12px);
+
+    transition:.3s;
+}
+
+.link:hover{
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 13px 28px rgba(110,75,120,.13);
+}
+
+.link-content{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.link-icon{
+    width:45px;
+    height:45px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:14px;
+
+    color:white;
+    font-size:21px;
+}
+
+.link-text strong{
+    display:block;
+
+    font-size:13px;
+    font-weight:800;
+}
+
+.link-text small{
+    display:block;
+
+    margin-top:2px;
+
+    color:#999;
+    font-size:9px;
+}
+
+.arrow{
+    color:#ff6f9e;
+    font-size:14px;
+}
+
+
+/* Social colors */
+
+.whatsapp .link-icon{
+    background:#25D366;
+}
+
+.instagram .link-icon{
+    background:
+        linear-gradient(
+            135deg,
+            #833ab4,
+            #fd1d1d,
+            #fcb045
+        );
+}
+
+.facebook .link-icon{
+    background:#1877f2;
+}
+
+.tiktok .link-icon{
+    background:#111;
+}
+
+.map .link-icon{
+    background:#ea4335;
+}
+
+
+/* =========================
+   WHATSAPP PULSE
+========================= */
+
+.whatsapp{
+    border:1px solid rgba(37,211,102,.35);
+
+    animation:pulse 2.5s infinite;
+}
+
+@keyframes pulse{
+
+    0%{
+        box-shadow:
+            0 0 0 0 rgba(37,211,102,.25);
+    }
+
+    70%{
+        box-shadow:
+            0 0 0 8px rgba(37,211,102,0);
+    }
+
+    100%{
+        box-shadow:
+            0 0 0 0 rgba(37,211,102,0);
+    }
+}
+
+
+/* =========================
+   PRODUCTS
+========================= */
+
+.section-title{
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:8px;
+
+    margin:27px 0 13px;
+}
+
+.section-title h2{
+    font-size:16px;
+    font-weight:800;
+}
+
+.section-title i{
+    color:#ff76a4;
+}
+
+
+/* =========================
+   PRODUCT GALLERY
+========================= */
+
+.gallery{
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:7px;
+}
+
+.product{
+    position:relative;
+
+    aspect-ratio:.78;
+
+    overflow:hidden;
+
+    border-radius:17px;
+
+    box-shadow:
+        0 7px 18px rgba(100,70,120,.1);
+
+    transition:.3s;
+}
+
+.product:hover{
+    transform:translateY(-4px);
+}
+
+.product img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.4s;
+}
+
+.product:hover img{
+    transform:scale(1.07);
+}
+
+
+/* =========================
+   CATEGORIES
+========================= */
+
+.categories{
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:8px;
+
+    margin-top:12px;
+}
+
+.category{
+    padding:8px 16px;
+
+    color:#ed5589;
+
+    background:rgba(255,240,246,.88);
+
+    border:1px solid #ffc9dc;
+
+    border-radius:30px;
+
+    font-size:11px;
+    font-weight:800;
+
+    backdrop-filter:blur(8px);
+}
+
+
+/* =========================
+   SOCIAL
+========================= */
+
+.social{
+    display:flex;
+
+    justify-content:center;
+
+    gap:16px;
+
+    margin-top:24px;
+
+    padding-top:20px;
+
+    border-top:1px dashed #e8b8cb;
+}
+
+.social a{
+    width:40px;
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    color:white;
+
+    border-radius:50%;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+    transition:.3s;
+}
+
+.social a:hover{
+    transform:
+        translateY(-5px)
+        scale(1.05);
+}
+
+.social .wa{
+    background:#25D366;
+}
+
+.social .ig{
+    background:
+        linear-gradient(
+            135deg,
+            #833ab4,
+            #fd1d1d,
+            #fcb045
+        );
+}
+
+.social .tt{
+    background:#111;
+}
+
+.social .fb{
+    background:#1877F2;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+    text-align:center;
+
+    margin-top:14px;
+}
+
+.footer .heart{
+    color:#ff6f9e;
+
+    margin:0 5px;
+}
+
+.footer p{
+    font-size:12px;
+
+    font-weight:700;
+
+    color:#555;
+}
+
+.footer small{
+    display:block;
+
+    margin-top:7px;
+
+    color:#aaa;
+
+    font-size:9px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:390px){
+
+    body{
+        padding:12px 8px 30px;
+    }
+
+    .card{
+        padding:18px 12px 22px;
+    }
+
+    .profile-wrap{
+        width:130px;
+        height:130px;
+    }
+
+    .brand h1{
+        font-size:31px;
+    }
+
+    .features{
+        gap:5px;
+    }
+
+    .feature{
+        min-height:82px;
+    }
+
+    .feature i{
+        font-size:21px;
+    }
+
+    .feature span{
+        font-size:9px;
+    }
+
+    .link{
+        min-height:63px;
+    }
+
+    .gallery{
+        gap:5px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     BACKGROUND
+========================= -->
+
+<div class="bg-heart h1">♥</div>
+<div class="bg-heart h2">♥</div>
+<div class="bg-heart h3">♥</div>
+
+<div class="bg-star s1">★</div>
+<div class="bg-star s2">✦</div>
+<div class="bg-star s3">★</div>
+<div class="bg-star s4">✦</div>
+
+<div class="bg-cloud c1"></div>
+<div class="bg-cloud c2"></div>
+
+
+<div class="container">
+
+<div class="card">
+
+
+<!-- =========================
+     PROFILE
+========================= -->
+
+<div class="profile-wrap">
+
+    <img
+        src="logo.jpeg"
+        alt="Baby London">
+
+</div>
+
+
+<!-- =========================
+     BRAND
+========================= -->
+
+<div class="brand">
+
+    <h1>
+        Baby London<span>♥</span>
+    </h1>
+
+    <p>
+        ئەشیای جوان و کوالێتی بۆ منداڵان
+    </p>
+
+</div>
+
+
+<!-- =========================
+     FEATURES
+========================= -->
+
+<div class="features">
+
+    <div class="feature">
+
+        <i class="fa-solid fa-truck-fast"></i>
+
+        <span>
+            گەیاندن
+        </span>
+
+    </div>
+
+
+    <div class="feature">
+
+        <i class="fa-solid fa-award"></i>
+
+        <span>
+            کوالێتی
+        </span>
+
+    </div>
+
+
+    <div class="feature">
+
+        <i class="fa-solid fa-heart"></i>
+
+        <span>
+            تایبەت
+        </span>
+
+    </div>
+
+
+    <div class="feature">
+
+        <i class="fa-solid fa-shield-heart"></i>
+
+        <span>
+            باوەڕپێکراو
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     INFO
+========================= -->
+
+<div class="info">
+
+
+    <div class="info-item">
+
+        <div class="info-icon">
+
+            <i class="fa-regular fa-clock"></i>
+
+        </div>
+
+        <div class="info-title">
+            کاتی کارکردن
+        </div>
+
+        <div class="info-text">
+            ١٠ی بەیانی تا ١١ی شەو
+        </div>
+
+    </div>
+
+
+    <div class="info-item">
+
+        <div class="info-icon">
+
+            <i class="fa-solid fa-truck"></i>
+
+        </div>
+
+        <div class="info-title">
+            گەیاندن هەیە
+        </div>
+
+        <div class="info-text">
+           بۆ تەواوی کوردستان و عێراق
+        </div>
+
+    </div>
+
+
+</div>
+
+
+<!-- =========================
+     SOCIAL LINKS
+========================= -->
+
+<div class="links">
+
+
+<a
+href="https://wa.me/9647701497262"
+class="link whatsapp">
+
+    <div class="link-content">
+
+        <div class="link-icon">
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+        </div>
+
+        <div class="link-text">
+
+            <strong>
+                پەیوەندی بە واتسئەپ
+            </strong>
+
+            <small>
+                کلیک بکە بۆ پەیوەندی لە واتسئەپ
+            </small>
+
+        </div>
+
+    </div>
+
+    <i class="fa-solid fa-chevron-left arrow"></i>
+
+</a>
+
+
+<a
+href="https://www.instagram.com/baby_lond"
+class="link instagram">
+
+    <div class="link-content">
+
+        <div class="link-icon">
+
+            <i class="fa-brands fa-instagram"></i>
+
+        </div>
+
+        <div class="link-text">
+
+            <strong>
+                پەیجی ئینستاگرام
+            </strong>
+
+            <small>
+                سەیری پەیجی ئینستاگراممان بکە
+            </small>
+
+        </div>
+
+    </div>
+
+    <i class="fa-solid fa-chevron-left arrow"></i>
+
+</a>
+
+
+<a
+href="https://www.facebook.com/profile.php?id=100085444980072"
+class="link facebook">
+
+    <div class="link-content">
+
+        <div class="link-icon">
+
+            <i class="fa-brands fa-facebook"></i>
+
+        </div>
+
+        <div class="link-text">
+
+            <strong>
+                پەیجی فەیسبووک
+            </strong>
+
+            <small>
+                سەیری پەیجی فەیسبووکمان بکە
+            </small>
+
+        </div>
+
+    </div>
+
+    <i class="fa-solid fa-chevron-left arrow"></i>
+
+</a>
+
+
+<a
+href="https://www.tiktok.com/@baby_london1"
+class="link tiktok">
+
+    <div class="link-content">
+
+        <div class="link-icon">
+
+            <i class="fa-brands fa-tiktok"></i>
+
+        </div>
+
+        <div class="link-text">
+
+            <strong>
+                تیک تۆک
+            </strong>
+
+            <small>
+                سەیری نوێترین ڤیدیۆکانمان بکە
+            </small>
+
+        </div>
+
+    </div>
+
+    <i class="fa-solid fa-chevron-left arrow"></i>
+
+</a>
+
+
+<a
+href="https://maps.app.goo.gl/jdcvrtcFagw6opFP8"
+class="link map">
+
+    <div class="link-content">
+
+        <div class="link-icon">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+        </div>
+
+        <div class="link-text">
+
+            <strong>
+                ناونیشان لە نەخشە
+            </strong>
+
+            <small>
+                دۆزینەوەی شوێنی فرۆشگا
+            </small>
+
+        </div>
+
+    </div>
+
+    <i class="fa-solid fa-chevron-left arrow"></i>
+
+</a>
+
+
+</div>
+
+
+<!-- =========================
+     PRODUCTS
+========================= -->
+
+<div class="section-title">
+
+    <i class="fa-solid fa-heart"></i>
+
+    <h2>
+        بەرهەمەکانمان
+    </h2>
+
+    <i class="fa-solid fa-heart"></i>
+
+</div>
+
+
+<div class="gallery">
+
+
+<div class="product">
+    <img src="1.jpeg" alt="Product 1">
+</div>
+
+
+<div class="product">
+    <img src="2.jpeg" alt="Product 2">
+</div>
+
+
+<div class="product">
+    <img src="3.jpeg" alt="Product 3">
+</div>
+
+
+<div class="product">
+    <img src="4.jpeg" alt="Product 4">
+</div>
+
+
+</div>
+
+
+<!-- Categories -->
+
+<div class="categories">
+
+    <div class="category">
+        👦 کوڕان
+    </div>
+
+    <div class="category">
+        👧 کچان
+    </div>
+
+    <div class="category">
+        🧸 مناڵان
+    </div>
+
+</div>
+
+
+<!-- =========================
+     SOCIAL FOOTER
+========================= -->
+
+<div class="social">
+
+
+<a
+class="wa"
+href="https://wa.me/9647701497262">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+
+<a
+class="ig"
+href="https://www.instagram.com/baby_lond">
+
+    <i class="fa-brands fa-instagram"></i>
+
+</a>
+
+
+<a
+class="tt"
+href="https://www.tiktok.com/@baby_london1">
+
+    <i class="fa-brands fa-tiktok"></i>
+
+</a>
+
+
+<a
+class="fb"
+href="https://www.facebook.com/profile.php?id=100085444980072">
+
+    <i class="fa-brands fa-facebook-f"></i>
+
+</a>
+
+
+</div>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<div class="footer">
+
+    <p>
+
+        <span class="heart">
+            ♥
+        </span>
+
+        بە خۆشحاڵی خزمەتتان دەکەین
+
+        <span class="heart">
+            ♥
+        </span>
+
+    </p>
+
+
+    <small>
+        © 2026 Baby London — هەموو مافەکان پارێزراون
+    </small>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+</body>
+
+</html>
